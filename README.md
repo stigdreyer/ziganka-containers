@@ -12,7 +12,6 @@ Apps included:
   running [dirkwa's fork image](https://github.com/dirkwa/signalk-server) on a
   rolling tag; the image is overridable per-device from Cockpit
 - **Snapcast Client** — Snapcast client playing audio out the HDMI port
-- **OnaPlotter** — touch-first SignalK chartplotter (AIS, CPA/TCPA, anchor watch, route editing)
 
 Built with the
 [container-packaging-tools](https://github.com/halos-org/container-packaging-tools)
@@ -38,14 +37,11 @@ Halpi2/
 │   ├── homeassistant/         # Home Assistant Core (+ prestart SSO client reg)
 │   ├── music-assistant/       # Music Assistant (incl. bundled Snapserver)
 │   ├── signalk-server/        # Signal K Server (fork; configurable image)
-│   ├── snapclient/            # Snapcast client → HDMI audio
-│   └── ona-plotter/           # OnaPlotter SignalK chartplotter
+│   └── snapclient/            # Snapcast client → HDMI audio
 ├── docs/
 │   ├── app-integration-patterns.md  # networking/TLS/SSO gotchas for new apps
 │   ├── homeassistant-oidc.md  # HA ↔ Authelia SSO setup
 │   └── musicassistant-sso.md  # MA → HA → Authelia SSO setup
-├── docker/
-│   └── ona-plotter/           # CI image build context for OnaPlotter
 ├── tools/
 │   └── build-all.sh           # Build all .deb packages locally
 └── .github/workflows/
@@ -53,8 +49,7 @@ Halpi2/
     ├── release.yml            # Build + publish APT repo on version tag
     ├── check-updates.yml      # Daily PR for new HA/MA image versions
     ├── check-snapclient-updates.yml  # Daily PR for new Snapcast releases
-    ├── check-signalk-upstream.yml    # Daily PR on upstream Signal K drift
-    └── build-ona-plotter-image.yml  # Build + publish OnaPlotter container image
+    └── check-signalk-upstream.yml    # Daily PR on upstream Signal K drift
 ```
 
 ## APT repository
@@ -74,7 +69,7 @@ Then install or upgrade apps with standard apt:
 ```bash
 sudo apt install ziganka-container-store ziganka-homeassistant-container \
   ziganka-music-assistant-container ziganka-signalk-server-container \
-  ziganka-snapclient-container ziganka-ona-plotter-container
+  ziganka-snapclient-container
 ```
 
 > **Signal K note:** the fork shares `app_id`/`client_id`/port 3000 with the
