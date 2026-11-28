@@ -25,18 +25,18 @@ Description: Ziganka container application store for Cockpit Container Apps
 Tag: role::container-store
 
 Package: ziganka-homeassistant-container
-Version: 2026.11.2-36
+Version: 2026.11.3-37
 Architecture: all
 Maintainer: Stig Dreyer <stig.dreyer@busy-brain.de>
 Installed-Size: 66
 Depends: docker-compose | docker-compose-plugin, halos-core-containers (>= 0.5.0), docker.io (>= 20.10) | docker-ce (>= 20.10)
 Conflicts: boat-homeassistant-container
 Breaks: halos-core-containers (<< 0.3.2), homarr-container-adapter (<< 0.4.6)
-Filename: pool/main/ziganka-homeassistant-container_2026.11.2-36_all.deb
-Size: 16548
-MD5sum: 86be09f07cad08f101681a906b81b73b
-SHA1: 9d31d2f52a8924612ea81ea8d0818887d1f49946
-SHA256: 55824a89e4d0e9be3583543344928db170c42f971a282f01ce95910cbf28af66
+Filename: pool/main/ziganka-homeassistant-container_2026.11.3-37_all.deb
+Size: 16544
+MD5sum: b3329bfee2fce13c7b1ba9d149804b80
+SHA1: fc907f4ad327ef2baecdaee52e4f37df67c80d37
+SHA256: 9b1fb72049ba5166ea0b6231be1d673279636839374dbad33e822a2ecba87ab4
 Section: web
 Priority: optional
 Homepage: https://www.home-assistant.io/
@@ -54,18 +54,18 @@ Description: Open-source home automation platform
 Tag: role::container-app, field::ziganka, category::automation, interface::web, use::organizing, x-display-name::Home Assistant
 
 Package: ziganka-music-assistant-container
-Version: 2.10.12-40
+Version: 2.10.14-41
 Architecture: all
 Maintainer: Stig Dreyer <stig.dreyer@busy-brain.de>
 Installed-Size: 65
 Depends: docker-compose | docker-compose-plugin, halos-core-containers (>= 0.5.0), docker.io (>= 20.10) | docker-ce (>= 20.10)
 Conflicts: boat-music-assistant-container
 Breaks: halos-core-containers (<< 0.3.2), homarr-container-adapter (<< 0.4.6)
-Filename: pool/main/ziganka-music-assistant-container_2.10.12-40_all.deb
-Size: 14906
-MD5sum: 22ec578514c76a97a47451995a439bf1
-SHA1: c8d24ad44294ab7e745990f30722d2845ad10ade
-SHA256: f37e0d0e0cdfd8df50ba4181eef30f1dcadfdc630a736be53f673ff1ebe3bb2c
+Filename: pool/main/ziganka-music-assistant-container_2.10.14-41_all.deb
+Size: 14920
+MD5sum: 1ce984344a229bc8ec024165639194a6
+SHA1: 4a4683ffbbca379f50479292f22245bc81bdd00f
+SHA256: 0497bd551b1d51d0519a61162ccbea33b65005ef8ead8027c8f36939aebbed1d
 Section: sound
 Priority: optional
 Homepage: https://www.music-assistant.io/
@@ -92,10 +92,10 @@ Installed-Size: 102
 Depends: docker-compose | docker-compose-plugin, halos-core-containers (>= 0.5.0), docker.io (>= 20.10) | docker-ce (>= 20.10), python3-bcrypt
 Breaks: halos-core-containers (<< 0.3.2), homarr-container-adapter (<< 0.4.6)
 Filename: pool/main/ziganka-signalk-server-container_2.31.1-17_all.deb
-Size: 30654
-MD5sum: 6975d02aac62e7da3576cc45bb08b145
-SHA1: b4d428e1a64feea2f9d78c7396b694b78e7dbd48
-SHA256: b420a4736936519a1b54d7b5843188d693d954f3feb6d3dcf9fffa562fea0c15
+Size: 30672
+MD5sum: edd63f92fc21fd63c60902fcf6d6dfe8
+SHA1: e58b91574e1bf3781b41f203116a23827d865622
+SHA256: ba9c07c587f5ec054d83d29a612e579d3537eafecf8cd987a8db641fa31954f0
 Section: net
 Priority: optional
 Homepage: https://signalk.org/
@@ -120,10 +120,10 @@ Installed-Size: 63
 Depends: docker-compose | docker-compose-plugin, halos-core-containers (>= 0.5.0), docker.io (>= 20.10) | docker-ce (>= 20.10), ziganka-music-assistant-container
 Conflicts: boat-snapclient-container
 Filename: pool/main/ziganka-snapclient-container_0.35.0-21_all.deb
-Size: 15050
-MD5sum: 6bcdfdcb078827f1f221cc7943318592
-SHA1: 08914d62ff42b17b8830ee47ea98c4090a11dd27
-SHA256: e4833ade060eddd1fbcad0a40bbdf244f5759cb22afa453c7a3d2d0ee4cd8063
+Size: 15054
+MD5sum: 5fc5efed632a99c96412861d09526e6c
+SHA1: ce08dd986dd188c9e80e662f4b50753cd0d2ba42
+SHA256: dd8451deba6c9f07e7209d382c8bcdbc2c1ed877ba50400a9734bd0e663cfd64
 Section: sound
 Priority: optional
 Homepage: https://github.com/badaix/snapcast
@@ -142,10 +142,10 @@ Maintainer: Stig Dreyer <stigdreyer@nxtmilestone.com>
 Installed-Size: 54
 Depends: docker-compose | docker-compose-plugin, docker.io (>= 20.10) | docker-ce (>= 20.10)
 Filename: pool/main/ziganka-wyoming-piper-container_2.5.4-7_all.deb
-Size: 15182
-MD5sum: e5ade488d083a00195100f8f6c229bf0
-SHA1: 59d9b19f463dc782593dabe26b399b5c92788753
-SHA256: 51a5cc27c79028a800fd0faf558549d588299b673867d2eae815bc3be35f343e
+Size: 15176
+MD5sum: e25bd8481a7822e784114270354981e6
+SHA1: a2548bba91318b946aba1c45496d415d36efe5de
+SHA256: d367cae582719453502fdb4441b663569510fb088e50df7abf035b3863446a50
 Section: sound
 Priority: optional
 Homepage: https://github.com/rhasspy/wyoming-piper
