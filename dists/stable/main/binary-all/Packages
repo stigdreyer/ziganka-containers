@@ -4,10 +4,10 @@ Architecture: all
 Maintainer: Stig Dreyer <stig.dreyer@busy-brain.de>
 Installed-Size: 17
 Filename: pool/main/ziganka-container-store_0.3.0-1_all.deb
-Size: 3492
-MD5sum: f023879366453d42cd7e4cfc35b620ed
-SHA1: a99f71b993f7b0d8f69127d8a5c7dd9257652979
-SHA256: 175e6e1f192b731e63907fa6956b701c19c60fe85cf9a7ffdf3e854ac19fe2d7
+Size: 3476
+MD5sum: dd8b44cf591ea6bf0b6fbfce954e0db9
+SHA1: dd6601dc8d3a2312d7db813f05c1a0cdb33620a4
+SHA256: 50b8e3b4704cec84defed7dec081a4fde1c436ca7724194f5ec9f0c765403c48
 Section: admin
 Priority: optional
 Homepage: https://github.com/stigdreyer/ziganka-containers
@@ -33,10 +33,10 @@ Depends: docker-compose | docker-compose-plugin, halos-core-containers (>= 0.5.0
 Conflicts: boat-homeassistant-container
 Breaks: halos-core-containers (<< 0.3.2), homarr-container-adapter (<< 0.4.6)
 Filename: pool/main/ziganka-homeassistant-container_2026.11.2-36_all.deb
-Size: 16546
-MD5sum: 0ba90b91c0f0e56b767bdceabffcbe28
-SHA1: 3117bf28ecf37aa39108ca01f0d41b4a905955b2
-SHA256: 72b276668884e936a42009dd47622f1e931dfb546900255941d1de303efeb3d9
+Size: 16548
+MD5sum: 86be09f07cad08f101681a906b81b73b
+SHA1: 9d31d2f52a8924612ea81ea8d0818887d1f49946
+SHA256: 55824a89e4d0e9be3583543344928db170c42f971a282f01ce95910cbf28af66
 Section: web
 Priority: optional
 Homepage: https://www.home-assistant.io/
@@ -62,10 +62,10 @@ Depends: docker-compose | docker-compose-plugin, halos-core-containers (>= 0.5.0
 Conflicts: boat-music-assistant-container
 Breaks: halos-core-containers (<< 0.3.2), homarr-container-adapter (<< 0.4.6)
 Filename: pool/main/ziganka-music-assistant-container_2.10.12-40_all.deb
-Size: 14908
-MD5sum: 198d961d4bea34e54578f385fef56605
-SHA1: 2ef01c2efe99adcc809ccda2bc84576a966f82e5
-SHA256: d9ab3d685d89a5ae25325699631f3d8e5f2ff542dea4156cf8aaf140b3b022ac
+Size: 14906
+MD5sum: 22ec578514c76a97a47451995a439bf1
+SHA1: c8d24ad44294ab7e745990f30722d2845ad10ade
+SHA256: f37e0d0e0cdfd8df50ba4181eef30f1dcadfdc630a736be53f673ff1ebe3bb2c
 Section: sound
 Priority: optional
 Homepage: https://www.music-assistant.io/
@@ -84,40 +84,6 @@ Description: Music library manager and streaming hub
  - Snapcast (uses MA's bundled Snapserver)
 Tag: role::container-app, field::ziganka, category::media, interface::web, use::playing, sound::player, x-display-name::Music Assistant
 
-Package: ziganka-ona-plotter-container
-Version: 0.0.0+git20260520.347afb4-2
-Architecture: all
-Maintainer: Stig Dreyer <stigdreyer@nxtmilestone.com>
-Installed-Size: 67
-Depends: docker-compose | docker-compose-plugin, halos-core-containers (>= 0.5.0), docker.io (>= 20.10) | docker-ce (>= 20.10)
-Breaks: halos-core-containers (<< 0.3.2), homarr-container-adapter (<< 0.4.6)
-Filename: pool/main/ziganka-ona-plotter-container_0.0.0+git20260520.347afb4-2_all.deb
-Size: 20318
-MD5sum: b0ea07a115dce52689f48e62f2559c51
-SHA1: fe49a05248b9d80bcac1eba8fa3cc23dd9b209fd
-SHA256: 0a3ce9bbe508ed7e7d68ad4b3b322fd0be1cf8f15b1a4fd72bda7db074695859
-Section: web
-Priority: optional
-Homepage: https://github.com/msallin/ona-plotter
-Description: Touch-first SignalK chartplotter
- OnaPlotter is a touch-first chart plotter that consumes a SignalK
- feed. One responsive app for the helm touchscreen, an iPad in the
- cockpit, or a phone in a jacket pocket — same data, WCAG-sized tap
- targets, full keyboard parity.
- .
- Features:
- - Chart view with AIS targets, CPA/TCPA danger pulse, ARPA from Mayara
- - Anchor watch (drop + set radius) with optional tide-aware grounding alarm
- - MOB, SART, EPIRB markers; stacked alarm banner driven by SignalK notifications
- - Route + waypoint editing, GPX import/export, regions and notes
- - Dashboard, Gauges, SailSteer, Wind Rose, History replay, passage Stats
- - Cruise / Race mode preset with polar-driven target boat speed
- - Plugin-aware: anchor-alarm, tides, buddy list, Mayara radar, flags
- .
- Built on Blazor WebAssembly + Leaflet. Served as static files; talks
- directly to your SignalK server from the browser.
-Tag: role::container-app, field::ziganka, category::navigation, interface::web, use::monitoring, x-display-name::OnaPlotter
-
 Package: ziganka-signalk-server-container
 Version: 2.31.1-17
 Architecture: all
@@ -126,10 +92,10 @@ Installed-Size: 102
 Depends: docker-compose | docker-compose-plugin, halos-core-containers (>= 0.5.0), docker.io (>= 20.10) | docker-ce (>= 20.10), python3-bcrypt
 Breaks: halos-core-containers (<< 0.3.2), homarr-container-adapter (<< 0.4.6)
 Filename: pool/main/ziganka-signalk-server-container_2.31.1-17_all.deb
-Size: 30668
-MD5sum: 9696b89cefe79632360681b348ca7ca6
-SHA1: 9d7f497059d5adc68864556c0467efef34505e16
-SHA256: 1f22b6e581ef2ea0123b60c6c6cf5cd163b5d480c91c0f52f8d0b4cf59654a9d
+Size: 30654
+MD5sum: 6975d02aac62e7da3576cc45bb08b145
+SHA1: b4d428e1a64feea2f9d78c7396b694b78e7dbd48
+SHA256: b420a4736936519a1b54d7b5843188d693d954f3feb6d3dcf9fffa562fea0c15
 Section: net
 Priority: optional
 Homepage: https://signalk.org/
@@ -154,10 +120,10 @@ Installed-Size: 63
 Depends: docker-compose | docker-compose-plugin, halos-core-containers (>= 0.5.0), docker.io (>= 20.10) | docker-ce (>= 20.10), ziganka-music-assistant-container
 Conflicts: boat-snapclient-container
 Filename: pool/main/ziganka-snapclient-container_0.35.0-21_all.deb
-Size: 15036
-MD5sum: aea6a5e98689130a20c351d9045a78dd
-SHA1: f5e37824d3a000254227d57872f8aa43bc1ef264
-SHA256: 47a47fdff59af6833d35fb4faac6d917a573f7464c7573f3ff28036a76007b86
+Size: 15050
+MD5sum: 6bcdfdcb078827f1f221cc7943318592
+SHA1: 08914d62ff42b17b8830ee47ea98c4090a11dd27
+SHA256: e4833ade060eddd1fbcad0a40bbdf244f5759cb22afa453c7a3d2d0ee4cd8063
 Section: sound
 Priority: optional
 Homepage: https://github.com/badaix/snapcast
@@ -176,10 +142,10 @@ Maintainer: Stig Dreyer <stigdreyer@nxtmilestone.com>
 Installed-Size: 54
 Depends: docker-compose | docker-compose-plugin, docker.io (>= 20.10) | docker-ce (>= 20.10)
 Filename: pool/main/ziganka-wyoming-piper-container_2.5.4-7_all.deb
-Size: 15188
-MD5sum: cc06ad7bfdeedb09deefd132fd165766
-SHA1: ab1144b1079eb4a17e30f8f6f17d86c58c4d8a55
-SHA256: 7b47b3e76bf9b8d4ea693b86d0f133c420449a4589a3ccea69f36978f254947e
+Size: 15182
+MD5sum: e5ade488d083a00195100f8f6c229bf0
+SHA1: 59d9b19f463dc782593dabe26b399b5c92788753
+SHA256: 51a5cc27c79028a800fd0faf558549d588299b673867d2eae815bc3be35f343e
 Section: sound
 Priority: optional
 Homepage: https://github.com/rhasspy/wyoming-piper
